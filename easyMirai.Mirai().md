@@ -1,5 +1,3 @@
-# easyMirai.Mirai()
-
 ## 关于
 
 ### 请求：

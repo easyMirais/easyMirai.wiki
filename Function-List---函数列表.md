@@ -12,11 +12,11 @@
 
 # 上传类
 
-* easyMirai.upload / 函数集
+* [easyMirai.upload / 函数集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.upload)
 
 # 事件类
 
-* easyMirai.event / 函数集
+* [easyMirai.event / 函数集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.event)
 
 # 获取类
 

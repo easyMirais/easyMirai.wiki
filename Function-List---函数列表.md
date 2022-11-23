@@ -8,7 +8,7 @@
 
 # 操作类
 
-* easyMirai.action / 函数集
+* [easyMirai.action / 函数集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.action)
 
 # 上传类
 

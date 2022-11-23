@@ -1,0 +1,18 @@
+# 关于
+
+## 包含的函数
+
+### 信息获取函数集
+* easyMirai.get.message
+
+### 列表获取函数集
+* easyMirai.get.list
+
+### 插件信息获取函数
+* easyMirai.get.info
+
+### 用户信息页获取函数集
+* easyMirai.get.proFile
+
+### 群设置获取函数
+* easyMirai.get.groupConfig()

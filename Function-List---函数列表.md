@@ -4,7 +4,7 @@
 
 # 发送类
 
-* easyMirai.send / 函数集
+* [easyMirai.send / 函数集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send)
 
 # 操作类
 

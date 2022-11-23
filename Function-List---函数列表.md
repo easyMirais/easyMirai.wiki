@@ -24,5 +24,5 @@
 
 # 设置类
 
-* easyMirai.set / 函数集
+* [easyMirai.set / 函数集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.set)
 

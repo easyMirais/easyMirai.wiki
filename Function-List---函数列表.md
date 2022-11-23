@@ -20,7 +20,7 @@
 
 # 获取类
 
-* easyMirai.get / 函数集
+* [easyMirai.get / 函数集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get)
 
 # 设置类
 

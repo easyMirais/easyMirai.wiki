@@ -2,9 +2,9 @@
 
 ## 包含的函数
 
-### 群聊设置操作集
+### 群聊设置操作函数集
 * easyMirai.set.group()
 
 
-### 群聊精华消息设置集
+### 群聊精华消息设置函数
 * easyMirai.set.essence()

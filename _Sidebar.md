@@ -1,0 +1,1 @@
+![](https://github.com/easyMirais/easyMirai/raw/master/Docs/assets/image/wiki-logo-s.png)

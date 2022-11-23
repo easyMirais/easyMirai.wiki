@@ -3,7 +3,7 @@
 ## 包含的函数
 
 ### 好友消息发送集
-* easyMirai.send.friend()
+* [easyMirai.send.friend()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.friend())
 
 ### 群聊消息发送集
 * easyMirai.send.group()

@@ -1,0 +1,15 @@
+
+# IDE Dir #
+/.idea/
+.idea/*
+/.idea/*
+/venv/
+venv/*
+/venv/*
+
+# Macos Dir #
+.DS_Store/*
+/.DS_Store/*
+*/.DS_Store/*
+
+*.log

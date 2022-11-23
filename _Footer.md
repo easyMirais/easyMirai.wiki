@@ -1,1 +1,1 @@
-![](./assets/wiki-logo-s.png)]
+![](./assets/wiki-logo-s.png)

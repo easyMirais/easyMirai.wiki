@@ -1,6 +1,6 @@
 # 初始化
 
-* easyMirai.Mirai() / 方法
+* [easyMirai.Mirai() / 方法](https://github.com/easyMirais/easyMirai/wiki/easyMirai.Mirai())
 
 # 发送类
 

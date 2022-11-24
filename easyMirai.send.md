@@ -6,7 +6,7 @@
 * [easyMirai.send.friend()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.friend())
 
 ### 群聊消息发送集
-* easyMirai.send.group()
+* [easyMirai.send.group()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.group())
 
 ### 互动消息发送集
 * easyMirai.send.nudge()

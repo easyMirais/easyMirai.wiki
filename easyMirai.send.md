@@ -12,7 +12,7 @@
 * [easyMirai.send.nudge()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.nudge())
 
 ### 临时好友消息发送集
-* easyMirai.send.temp()
+* [easyMirai.send.temp()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.temp())
 
 ### 消息撤回函数
 * easyMirai.send.recall()

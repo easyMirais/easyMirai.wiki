@@ -9,7 +9,7 @@
 * [easyMirai.send.group()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.group())
 
 ### 互动消息发送集
-* easyMirai.send.nudge()
+* [easyMirai.send.nudge()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.nudge())
 
 ### 临时好友消息发送集
 * easyMirai.send.temp()

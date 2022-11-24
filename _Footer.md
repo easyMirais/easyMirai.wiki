@@ -1,1 +1,1 @@
-![](./assets/wiki-logo-s.png)
+![](https://github.com/easyMirais/easyMirai/wiki/assets/wiki-logo-s.png)

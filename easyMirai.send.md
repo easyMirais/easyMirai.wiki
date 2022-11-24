@@ -15,5 +15,4 @@
 * [easyMirai.send.temp()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.temp())
 
 ### 消息撤回函数
-* easyMirai.send.recall()
-
+* [easyMirai.send.recall()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.send.recall())

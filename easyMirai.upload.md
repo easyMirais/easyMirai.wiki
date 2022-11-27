@@ -4,4 +4,4 @@
 
 ### 图片上传类
 
-* easyMirai.upload.image()
+* [easyMirai.upload.image()](https://github.com/easyMirais/easyMirai/wiki/easyMirai.upload.image())

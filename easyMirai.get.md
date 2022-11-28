@@ -3,7 +3,7 @@
 ## 包含的函数
 
 ### 信息获取函数集
-* easyMirai.get.message
+* [easyMirai.get.message](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get.message)
 
 ### 列表获取函数集
 * easyMirai.get.list

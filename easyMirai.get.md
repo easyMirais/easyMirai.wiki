@@ -6,7 +6,7 @@
 * [easyMirai.get.message](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get.message)
 
 ### 列表获取函数集
-* easyMirai.get.list
+* [easyMirai.get.list](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get.list)
 
 ### 插件信息获取函数
 * easyMirai.get.info

@@ -9,7 +9,7 @@
 * [easyMirai.get.list](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get.list)
 
 ### 插件信息获取函数
-* easyMirai.get.info
+* [easyMirai.get.info](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get.info)
 
 ### 用户信息页获取函数集
 * easyMirai.get.proFile

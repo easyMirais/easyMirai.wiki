@@ -8,6 +8,6 @@ easyMirai Python库是为了应对想要快速搭建QBot而设计的，基于 [m
 
 对于文档的任何疑问及建议请在 [这里](https://github.com/easyMirais/easyMirai/issues) 提交所遇到的问题和建议并添加 [`wiki`标记](https://github.com/easyMirais/easyMirai/labels) ，我们会尽快修改更正！
 
-相关文档正在制作中！敬请期待！
+相关文档于2022.12.03完成第一版编写！目前正在制作项目二次开发文档！敬请期待awa！
 
 

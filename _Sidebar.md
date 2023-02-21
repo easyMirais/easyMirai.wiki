@@ -6,3 +6,4 @@
 * [事件函数处理集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.event)
 * [获取函数处理集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.get)
 * [设置函数处理集](https://github.com/easyMirais/easyMirai/wiki/easyMirai.set)
+* [一些示例集](https://github.com/easyMirais/easyMirai/wiki/Example)
